@@ -1,29 +1,54 @@
 const experiences = [
   {
-    period: "2025 — Present",
+    period: "Jan 2025 — Present",
     role: "Frontend Developer & UI/UX Designer",
     company: "Freelancing",
     description:
       "Designing and developing responsive web applications and websites for business clients. Creating modern UI, improving user experience, and building scalable frontend solutions with React and custom styling.",
-    technologies: ["React", "JavaScript", "HTML", "CSS", "Express", "Jest"],
+    technologies: [
+      "Sydney",
+      "React",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Express",
+      "Jest",
+    ],
     current: true,
   },
+
   {
-    period: "2024 — 2024",
+    period: "Sep 2024 - Dec 2024",
     role: "UI/UX Designer Intern",
     company: "Mangotech Group Pty Ltd",
     description:
       "Designed user interfaces and interactive prototypes for web and mobile products. Created visual content, improved user experience, and supported website redesign and CMS integration.",
-    technologies: ["Figma", "Illustrator", "Photoshop", "Webflow", "Web3"],
+    technologies: [
+      "Melbourne",
+      "Figma",
+      "Illustrator",
+      "Photoshop",
+      "Webflow",
+      "Web3",
+    ],
     current: false,
   },
   {
-    period: "2018 — 2020",
+    period: "March 2023 - Nov 2024",
+    role: "Master of Information Technology",
+    company: "King's Own Institute (KOI)",
+    description: "",
+    technologies: ["Sydney"],
+    current: false,
+  },
+  {
+    period: "Oct 2018 - Dec 2020",
     role: "Frontend Developer",
     company: "Tab Solutions Ltd",
     description:
       "Developed cross-platform web applications and reusable UI components for SaaS products. Built responsive interfaces, performed testing and debugging, and collaborated with cross-functional teams in an agile environment.",
     technologies: [
+      "Mongolia",
       "React",
       "TypeScript",
       "Redux",
@@ -34,12 +59,20 @@ const experiences = [
     current: false,
   },
   {
-    period: "2017 — 2018",
+    period: "Jun 2017 - Aug 2018",
     role: "Testing Engineer Intern",
     company: "Khan Bank",
     description:
       "Performed usability testing across digital platforms, reported issues, and supported data preparation for system improvements. Worked with teams to enhance product quality and stability.",
-    technologies: ["SQL", "Oracle", "Testing", "Data Analysis"],
+    technologies: ["Mongolia", "SQL", "Oracle", "Testing", "Data Analysis"],
+    current: false,
+  },
+  {
+    period: "Sep 2016 - Jan 2019",
+    role: "Bachelor of Management Information Systems",
+    company: "University of Finance and Economic",
+    description: "",
+    technologies: ["Mongolia"],
     current: false,
   },
 ];
@@ -47,6 +80,20 @@ const experiences = [
 export const Experience = () => {
   return (
     <section id="experience" className="py-32 relative overflow-hidden">
+      {[...Array(30)].map((_, i) => (
+        <div
+          className="absolute w-1.5 h-1.5 rounded-full opacity-60"
+          style={{
+            backgroundColor: "#20B2A6",
+            left: `${Math.random() * 100}%`,
+            top: `${Math.random() * 100}%`,
+            animation: `slow-drift ${
+              15 + Math.random() * 20
+            }s ease-in-out infinite`,
+            animationDelay: `${Math.random() * 5}s`,
+          }}
+        />
+      ))}
       <div
         className="absolute top-1/2 left-1/4 w-96
        h-96 bg-primary/5 rounded-full blur-3xl -translate-y-1/2"
@@ -74,7 +121,10 @@ export const Experience = () => {
               <div
                 key={idx}
                 className="relative grid md:grid-cols-2 gap-8 animate-fade-in"
-                style={{ animationDelay: `${(idx + 1) * 150}ms` }}
+                style={{
+                  animationDelay: `${(idx + 1) * 150}ms`,
+                  marginBottom: "auto",
+                }}
               >
                 {/* Timeline Dot */}
                 <div className="absolute left-0 md:left-1/2 top-0 w-3 h-3 bg-primary rounded-full -translate-x-1/2 ring-4 ring-background z-10">
