@@ -61,16 +61,15 @@ export const Hero = () => {
       {/* Content */}
       <div className="container mx-auto px-6 pt-32 pb-20 relative z-10">
         <div className="grid  items-center justify-items-center text-center">
-          <div className="space-y-8 flex flex-col items-center">
+          <div className="space-y-8 flex flex-col items-center text-justify">
             {/* Headline */}
             <div className="space-y-4 justify-items-center">
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-100">
                 Hello <span className="text-primary glow-text">&</span> Welcome
               </h1>
-              <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                Hi, I'm Naomi Ider — a frontend developer specializing in React,
-                Javascript, and TypeScript. I build user friendly web
-                applications that people love.
+              <p className="text-center text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
+                I'm Naomi Ider — a frontend developer based in Sydney. I build
+                user friendly web applications that people love.
               </p>
             </div>
 

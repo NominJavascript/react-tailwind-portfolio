@@ -2,40 +2,40 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
   {
-    title: "Fintech Dashboard",
+    title: "Job & Work",
     description:
-      "A comprehensive financial analytics platform with real-time data visualization, portfolio management, and AI-powered insights.",
-    image: "/projects/project1.png",
+      "a Japanese job matching platform that connects employers with foreign workers in Japan for both short‑term and long‑term employment opportunities.",
+    image: "/projects/job-work.jpg",
     tags: ["React", "Typescript", "NodeJS"],
-    link: "#",
+    link: "https://jobandwork.jp/",
     github: "#",
   },
   {
-    title: "E-Commerce Platform",
+    title: "Tab Systems",
     description:
-      "A full-featured e-commerce solution with inventory management, payment processing, and analytics dashboard.",
-    image: "/projects/project2.png",
-    tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind"],
-    link: "#",
+      "IT company website that builds digital products, HR support for Mongolian IT workers in Japan, and cybersecurity services.",
+    image: "/projects/tab-system.jpg",
+    tags: ["Next.js", "React", "PostgreSQL", "Bootstrap"],
+    link: "https://tabsystems.tech/",
     github: "#",
   },
   {
-    title: "AI Writing Assistant",
+    title: "Responsive Slider",
     description:
-      "An intelligent writing tool powered by GPT-4, helping users create better content faster.",
-    image: "/projects/project3.png",
-    tags: ["React", "OpenAI", "Python", "FastAPI"],
-    link: "#",
-    github: "#",
+      "It’s a simple React + Vite demo site showing a responsive image/content slider component built with React and deployed on Netlify.",
+    image: "/projects/slider.jpg",
+    tags: ["React", "Vite", "HTML", "SCSS"],
+    link: "https://react-vite-slider-responsive.netlify.app/",
+    github: "https://github.com/NominJavascript/React-Vite-Slider",
   },
   {
-    title: "Project Management Tool",
+    title: "Cupcake mini game",
     description:
-      "A collaborative workspace for teams with real-time updates, task tracking, and integrations.",
-    image: "/projects/project4.png",
-    tags: ["Next.js", "Socket.io", "MongoDB", "Redis"],
-    link: "#",
-    github: "#",
+      "A simple interactive web game where you smash cupcakes that pop up and score points, built as a programming exercise.",
+    image: "/projects/cupcake.jpg",
+    tags: ["Javascript", "HTML", "CSS"],
+    link: "https://cupcake-smash.netlify.app/",
+    github: "https://github.com/NominJavascript/cupcake-smash",
   },
 ];
 
@@ -52,15 +52,11 @@ export const Projects = () => {
             Featured Work
           </span>
           <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-secondary-foreground">
-            Projects that
-            <span className="font-serif italic font-normal text-white">
-              {" "}
-              make an impact.
-            </span>
+            Projects
           </h2>
           <p className="text-muted-foreground animate-fade-in animation-delay-200">
-            A selection of my recent work, from complex web applications to
-            innovative tools that solve real-world problems.
+            A showcase of my recent work, from practical web applications that
+            solve real-world problems to simple, fun games.
           </p>
         </div>
 
@@ -88,11 +84,15 @@ export const Projects = () => {
                 <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <a
                     href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
                   >
                     <ArrowUpRight className="w-5 h-5" />
                   </a>
                   <a
+                    target="_blank"
+                    rel="noopener noreferrer"
                     href={project.github}
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
                   >
@@ -133,12 +133,12 @@ export const Projects = () => {
         </div>
 
         {/* View All CTA */}
-        <div className="text-center mt-12 animate-fade-in animation-delay-500">
+        {/* <div className="text-center mt-12 animate-fade-in animation-delay-500">
           <AnimatedBorderButton>
             View All Projects
             <ArrowUpRight className="w-5 h-5" />
           </AnimatedBorderButton>
-        </div>
+        </div> */}
       </div>
     </section>
   );

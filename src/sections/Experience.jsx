@@ -1,38 +1,45 @@
 const experiences = [
   {
-    period: "2022 — Present",
-    role: "Senior Frontend Engineer",
-    company: "Tech Innovators Inc.",
+    period: "2025 — Present",
+    role: "Frontend Developer & UI/UX Designer",
+    company: "Freelancing",
     description:
-      "Leading frontend architecture for a suite of fintech products. Implemented micro-frontend architecture, reduced bundle size by 40%, and mentored a team of 5 developers.",
-    technologies: ["React", "TypeScript", "Next.js", "GraphQL"],
+      "Designing and developing responsive web applications and websites for business clients. Creating modern UI, improving user experience, and building scalable frontend solutions with React and custom styling.",
+    technologies: ["React", "JavaScript", "HTML", "CSS", "Express", "Jest"],
     current: true,
   },
   {
-    period: "2020 — 2022",
-    role: "Frontend Engineer",
-    company: "Digital Solutions Co.",
+    period: "2024 — 2024",
+    role: "UI/UX Designer Intern",
+    company: "Mangotech Group Pty Ltd",
     description:
-      "Built and maintained multiple React applications for enterprise clients. Introduced automated testing practices that improved code coverage to 85%.",
-    technologies: ["React", "Redux", "Jest", "Cypress"],
+      "Designed user interfaces and interactive prototypes for web and mobile products. Created visual content, improved user experience, and supported website redesign and CMS integration.",
+    technologies: ["Figma", "Illustrator", "Photoshop", "Webflow", "Web3"],
     current: false,
   },
   {
-    period: "2019 — 2020",
-    role: "Junior Developer",
-    company: "StartUp Labs",
+    period: "2018 — 2020",
+    role: "Frontend Developer",
+    company: "Tab Solutions Ltd",
     description:
-      "Contributed to the development of a SaaS platform from MVP to production. Collaborated with designers to implement pixel-perfect UI components.",
-    technologies: ["React", "Node.js", "MongoDB", "AWS"],
+      "Developed cross-platform web applications and reusable UI components for SaaS products. Built responsive interfaces, performed testing and debugging, and collaborated with cross-functional teams in an agile environment.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Node.js",
+      "Ant Design",
+      "Bootstrap",
+    ],
     current: false,
   },
   {
-    period: "2018 — 2019",
-    role: "Freelance Developer",
-    company: "Self-Employed",
+    period: "2017 — 2018",
+    role: "Testing Engineer Intern",
+    company: "Khan Bank",
     description:
-      "Delivered custom web solutions for small businesses and startups. Built 15+ websites and applications, handling everything from design to deployment.",
-    technologies: ["JavaScript", "PHP", "WordPress", "MySQL"],
+      "Performed usability testing across digital platforms, reported issues, and supported data preparation for system improvements. Worked with teams to enhance product quality and stability.",
+    technologies: ["SQL", "Oracle", "Testing", "Data Analysis"],
     current: false,
   },
 ];
@@ -47,32 +54,14 @@ export const Experience = () => {
 
       <div className="container mx-auto px-6 relative z-10">
         {/* Section Header */}
-        <div className="max-w-3xl mb-16">
-          <span
-            className="text-secondary-foreground text-sm
-           font-medium tracking-wider uppercase animate-fade-in"
-          >
-            Career Journey
-          </span>
+        <div className=" mb-16 justify-items-center">
           <h2
-            className="text-4xl md:text-5xl font-bold
+            className="my-auto text-4xl md:text-5xl font-bold
            mt-4 mb-6 animate-fade-in animation-delay-100
             text-secondary-foreground"
           >
-            Experience that{" "}
-            <span className="font-serif italic font-normal text-white">
-              {" "}
-              speaks volumes.
-            </span>
+            Experiences
           </h2>
-
-          <p
-            className="text-muted-foreground
-           animate-fade-in animation-delay-200"
-          >
-            A timeline of my professional growth, from curious beginner to
-            senior engineer leading teams and building products at scale.
-          </p>
         </div>
 
         {/* Timeline */}
