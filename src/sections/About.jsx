@@ -38,9 +38,9 @@ export const About = () => {
             </h2>
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                I’m a Frontend Developer and UI/UX Designer with over 3 years of
-                experience building web applications across SaaS, finance, and
-                tech industries. I enjoy turning ideas into clean, user-friendly
+                I’m a Frontend Developer and UI/UX Designer with experience
+                building web applications across SaaS, finance, and tech
+                industries. I enjoy turning ideas into clean, user-friendly
                 interfaces that balance design and functionality.
               </p>
               <p>

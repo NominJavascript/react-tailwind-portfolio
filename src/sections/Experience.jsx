@@ -1,36 +1,29 @@
 const experiences = [
   {
-    period: "Jan 2025 — Present",
-    role: "Frontend Developer & UI/UX Designer",
-    company: "Freelancing",
+    period: "Jun 2025 — Aug 2025",
+    role: "Developer & UX Designer",
+    company: "Jana Partners Pty Ltd",
     description:
-      "Designing and developing responsive web applications and websites for business clients. Creating modern UI, improving user experience, and building scalable frontend solutions with React and custom styling.",
-    technologies: [
-      "Sydney",
-      "React",
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "Express",
-      "Jest",
-    ],
-    current: true,
+      "Redesigned and built a professional accounting and business advisory firm offering bookkeeping, payroll, tax, and compliance services to support business growth and financial management.",
+    technologies: ["Sydney"],
+    current: false,
   },
-
+  {
+    period: "Jan 2025 — Mar 2025",
+    role: "Frontend Developer",
+    company: "Clothing Nepal Pty Ltd",
+    description:
+      "Developed cross-platform web applications and reusable UI components for SaaS products. Built responsive interfaces, performed testing and debugging, and collaborated with cross-functional teams in an agile environment.",
+    technologies: ["Sydney"],
+    current: false,
+  },
   {
     period: "Sep 2024 - Dec 2024",
     role: "UI/UX Designer Intern",
     company: "Mangotech Group Pty Ltd",
     description:
       "Designed user interfaces and interactive prototypes for web and mobile products. Created visual content, improved user experience, and supported website redesign and CMS integration.",
-    technologies: [
-      "Melbourne",
-      "Figma",
-      "Illustrator",
-      "Photoshop",
-      "Webflow",
-      "Web3",
-    ],
+    technologies: ["Melbourne"],
     current: false,
   },
   {
@@ -39,32 +32,6 @@ const experiences = [
     company: "King's Own Institute (KOI)",
     description: "",
     technologies: ["Sydney"],
-    current: false,
-  },
-  {
-    period: "Oct 2018 - Dec 2020",
-    role: "Frontend Developer",
-    company: "Tab Solutions Ltd",
-    description:
-      "Developed cross-platform web applications and reusable UI components for SaaS products. Built responsive interfaces, performed testing and debugging, and collaborated with cross-functional teams in an agile environment.",
-    technologies: [
-      "Mongolia",
-      "React",
-      "TypeScript",
-      "Redux",
-      "Node.js",
-      "Ant Design",
-      "Bootstrap",
-    ],
-    current: false,
-  },
-  {
-    period: "Jun 2017 - Aug 2018",
-    role: "Testing Engineer Intern",
-    company: "Khan Bank",
-    description:
-      "Performed usability testing across digital platforms, reported issues, and supported data preparation for system improvements. Worked with teams to enhance product quality and stability.",
-    technologies: ["Mongolia", "SQL", "Oracle", "Testing", "Data Analysis"],
     current: false,
   },
   {

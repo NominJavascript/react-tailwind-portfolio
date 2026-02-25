@@ -2,22 +2,22 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
   {
-    title: "Job & Work",
+    title: "Jana Partners",
     description:
-      "a Japanese job matching platform that connects employers with foreign workers in Japan for both short‑term and long‑term employment opportunities.",
-    image: "/projects/job-work.jpg",
-    tags: ["React", "Typescript", "NodeJS"],
-    link: "https://jobandwork.jp/",
+      "An Australia-based firm providing accounting, career coaching, business support, and secure international money transfer services.",
+    image: "/projects/jana-partner.jpg",
+    tags: ["Systeme.io", "JavaScript", "HTML", "CSS"],
+    link: "https://www.janapartners.com.au/",
     github: "#",
   },
   {
-    title: "Tab Systems",
+    title: "Clothing Nepal",
     description:
-      "IT company website that builds digital products, HR support for Mongolian IT workers in Japan, and cybersecurity services.",
-    image: "/projects/tab-system.jpg",
-    tags: ["Next.js", "React", "PostgreSQL", "Bootstrap"],
-    link: "https://tabsystems.tech/",
-    github: "#",
+      "Manufacturer and wholesaler of fashion accessories, supplying high-quality clothing through e-commerce to both domestic and international markets.",
+    image: "/projects/nepal.png",
+    tags: ["Next.js", "React", "MySql", "Bootstrap"],
+    link: "https://www.clothingnepal.com/",
+    github: "https://github.com/ravikandel/ICT-729-Clothing-Nepal-",
   },
   {
     title: "Responsive Slider",
